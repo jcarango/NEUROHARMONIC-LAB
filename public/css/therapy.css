@@ -1,0 +1,16 @@
+/* Estilo para los contenedores GPIO */
+.gpio-status {
+    transition: background-color 0.5s ease;
+}
+
+.gpio-status.active {
+    background-color: #9AE3A1; /* Verde claro cuando está activo */
+}
+
+.gpio-status.inactive {
+    background-color: #6B7280; /* Gris cuando no está activo */
+}
+
+.gpio-name {
+    font-weight: bold;
+}
